@@ -232,14 +232,14 @@ st.markdown("""
 <p><b>2013 - Present | 13+ Years | Chennai</b></p>
 <p>• Started as Associate Software Engineer → Grown to Project Coordinator</p>
 <p>• Coordinated 10+ projects, Mentored 50+ Interns / Mentors</p>
-<p>• Team Lead for Kavigai & Baisquare</p>
+<p>• Lead the Development for KAVIGAI(React & Android Native) & Baisquare</p>
 <p>• Awarded Best Android Developer for mPathy</p>
 </div>
 """, unsafe_allow_html=True)
 
 # ===== PROJECTS =====
 # ===== PROJECTS - 3 IN A ROW =====
-st.subheader("📱 NASO Projects - 8 Projects")
+st.subheader("📱 NASO/OWN Projects - 8 Projects")
 
 # --- ROW 1 ---
 col1, col2, col3 = st.columns(3)
@@ -342,9 +342,9 @@ st.subheader("🎓 Education")
 st.markdown("""
 <div class="card">
 <h3>MCA - Master of Computer Applications</h3>
-<p><b>University of Madras | 2013 | First Class with Distinction | Department Topper 🥇</b></p>
+<p><b>University of Madras | 2013 | First Class with Distinction </b></p>
 <h3>B.Sc Computer Science</h3>
-<p><b>AVC, University of Madras | 2010 | First Class with Distinction</b></p>
+<p><b>AVC, University of Madras | 2010 | First Class with Distinction| Department Topper 🥇</b></p>
 </div>
 """, unsafe_allow_html=True)
 
@@ -361,12 +361,43 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 # ===== CERTIFICATIONS =====
-st.subheader("📜 Certifications")
-st.markdown("""
-<div class="card">
-<p>• Android Development | • Project Coordination | • Python / Streamlit</p>
-</div>
-""", unsafe_allow_html=True)
+# ===== CERTIFICATES SECTION - 3 CERTIFICATES =====
+st.markdown("## 🏆 Certificates & Achievements")
+st.markdown("Verified Certificates - Click to View Original")
+
+c1, c2, c3 = st.columns(3)
+
+with c1:
+    st.markdown("""
+    <div style="background-color:#FFF3E0; padding:20px; border-radius:15px; text-align:center; border:2px solid #EF6C00; min-height:140px;">
+    <h3 style="margin:0;">🐍 Great Learning</h3>
+    <p style="margin:5px 0;"><b>Python Programming</b></p>
+    <p style="font-size:13px; color:#555; margin:0;">ID: FWZMORXD</p>
+    </div>
+    """, unsafe_allow_html=True)
+    st.link_button("🔍 Verify", "https://www.mygreatlearning.com/certificate/FWZMORXD", use_container_width=True)
+
+with c2:
+    st.markdown("""
+    <div style="background-color:#E3F2FD; padding:20px; border-radius:15px; text-align:center; border:2px solid #1565C0; min-height:140px;">
+    <h3 style="margin:0;">📈 Simplilearn</h3>
+    <p style="margin:5px 0;"><b>Intro to Data Analytics</b></p>
+    <p style="font-size:13px; color:#555; margin:0;">Course ID: 1217</p>
+    </div>
+    """, unsafe_allow_html=True)
+    st.link_button("🔍 Verify", "https://www.simplilearn.com/skillup-certificate-landing?token=eyJjb3Vyc2VfaWQiOiIxMjE3IiwiY2VydGlmaWNhdGVfdXJsIjoiaHR0cHM6XC9cL2NlcnRpZmljYXRlcy5zaW1wbGljZG4ubmV0XC9zaGFyZVwvMTExMDEyMjhfMTEwMDA0NTNfMTc5NjAzNzI2MzY3OC5wbmciLCJ1c2VybmFtZSI6IlN1Z2FueWEgTXVudXN3YW15In0%3D&utm_source=shared-certificate&utm_medium=lms&utm_campaign=shared-certificate-promotion&referrer=https%3A%2F%2Flms.simplilearn.com%2Fcourses%2F3794%2FIntroduction-to-Data-Analytics%2Fcertificate%2Fdownload-skillup&%24web_only=true&_branch_match_id=1656991124408005621&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXL87MLcjJ1EssKNDLyczL1k%2FVT8zwtjAMdk0ttUiyrytKTUstKsrMS49PKsovL04tsvXJzMtOTfHMAwDzIzZIQQAAAA%3D%3D", use_container_width=True)
+
+with c3:
+    st.markdown("""
+    <div style="background-color:#E8F5E9; padding:20px; border-radius:15px; text-align:center; border:2px solid #2E7D32; min-height:140px;">
+    <h3 style="margin:0;">🎓 Great Learning</h3>
+    <p style="margin:5px 0;"><b>Python For Data Science</b></p>
+    <p style="font-size:13px; color:#555; margin:0;">ID: YQVYJPCQ</p>
+    </div>
+    """, unsafe_allow_html=True)
+    st.link_button("🔍 Verify", "https://www.mygreatlearning.com/certificate/YQVYJPCQ", use_container_width=True)
+
+st.write("---")
 
 st.subheader("📩 Connect With Me")
 
