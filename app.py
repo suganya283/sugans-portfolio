@@ -1,5 +1,5 @@
 import streamlit as st
-
+import os 
 # ===== PAGE CONFIG =====
 st.set_page_config(page_title="Suganya Munuswamy | Portfolio", page_icon="👑", layout="wide")
 
@@ -147,16 +147,35 @@ h2, h3 { color: #1B5E20 !important; }
 st.markdown("""
 <div style="display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; gap:10px;">
 <h1 style="text-align:center; margin:0;">👑 Suganya Sudarsan</h1>
-<p style="font-size:18px; margin:0;"><b>Project Coordinator | Android Developer | 13+ Years in IT @ NASO Technologies</b></p>
-<p style="margin:0;">📍 Chennai, Tamil Nadu </p>
-
-<div style="display:flex; gap:15px; margin-top:10px;">
-<a href="www.linkedin.com/in/suganya-munuswamy-798a4463" target="_blank" style="text-decoration:none; background-color:#0A66C2; color:white; padding:10px 20px; border-radius:25px; font-weight:bold;">🔗 LinkedIn</a>
-<a href="https://github.com/suganya283/" target="_blank" style="text-decoration:none; background-color:#24292F; color:white; padding:10px 20px; border-radius:25px; font-weight:bold;">🐙 GitHub</a>
-<a href="mailto:sugan.lakshna@gmail.com" style="text-decoration:none; background-color:#2E7D32; color:white; padding:10px 20px; border-radius:25px; font-weight:bold;">📩 Email Me</a>
-</div>
+<p style="font-size:18px; margin:0;"><b>Data Analysis | Project Coordinator | Android Developer | 13+ Years in IT @ NASO Technologies</b></p>
+<p style="margin:0;">📍 Chennai, Tamil Nadu</p>
 </div>
 """, unsafe_allow_html=True)
+
+# Buttons - 4 in a row - Same Style
+b1, b2, b3, b4 = st.columns(4)
+
+with b1:
+    st.link_button("🔗 LinkedIn", "https://www.linkedin.com/in/suganya-munuswamy-798a4463", use_container_width=True)
+with b2:
+    st.link_button("🐙 GitHub", "https://github.com/suganya283/", use_container_width=True)
+with b3:
+    st.link_button("📩 Email Me", "mailto:sugan.lakshna@gmail.com", use_container_width=True)
+with b4:
+    # Resume Download
+    resume_path = "Suganya_Munuswamy_Resume.pdf"
+    if os.path.exists(resume_path):
+        with open(resume_path, "rb") as f:
+            st.download_button(
+                label="📄 Resume",
+                data=f,
+                file_name="Suganya_Munuswamy_Resume.pdf",
+                mime="application/pdf",
+                use_container_width=True
+            )
+    else:
+        st.link_button("📄 Resume", "https://www.linkedin.com/in/suganya-munuswamy-798a4463", use_container_width=True)
+
 st.write("---")
 
 # ===== ABOUT =====
