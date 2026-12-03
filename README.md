@@ -81,3 +81,9 @@ pip install -r requirements.txt
 
 # 4. Run
 streamlit run app.py
+
+
+Let's Connect! I'm open to Data Analyst / Project Coordinator / PMO Analyst opportunities.
+
+Email: sugan.lakshna@gmail.com
+Phone: +91 8939738647
