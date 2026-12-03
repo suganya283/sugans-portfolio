@@ -12,7 +12,7 @@ My Portfolio using python and streamlit minimal edition
 
 ## 🔗 Live Links
 
-- **🌐 Live Portfolio:** [Click Here](https://your-portfolio-link.streamlit.app)
+- **🌐 Live Portfolio:** [Click Here]https://sugans-portfolio-r9tev686izwwchtpysxmw7.streamlit.app/ 
 - **📊 Sales Dashboard Live Demo:** [sugan-store-dashboard-5fdeu2vr7qjewreyewuvhy.streamlit.app](https://sugan-store-dashboard-5fdeu2vr7qjewreyewuvhy.streamlit.app)
 - **💼 LinkedIn:** [linkedin.com/in/suganya-munuswamy-798a4463](https://www.linkedin.com/in/suganya-munuswamy-798a4463)
 - **🐙 GitHub:** [github.com/suganya283](https://github.com/suganya283)
